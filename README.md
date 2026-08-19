@@ -1,1 +1,1 @@
-This repo contains some of the PowerShell scripts I have made to automate user administration, reporting, and more. 
+This repository contains a collection of PowerShell scripts developed to automate user administration, reporting, system management, and other common IT operations. These scripts are designed to improve efficiency, reduce manual effort, and support day-to-day administrative tasks.
